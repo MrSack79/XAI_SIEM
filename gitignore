@@ -1,0 +1,14 @@
+# Datos y modelos (van en el release o en Drive, no en el repositorio)
+*.csv.gz
+*.parquet
+*.joblib
+*.db
+datos/
+modelos/
+# Credenciales
+kaggle.json
+.env
+*.token
+# Colab / Python
+__pycache__/
+.ipynb_checkpoints/
